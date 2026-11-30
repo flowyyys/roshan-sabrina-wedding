@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { invitationPaths } from "./invitation-links";
 import { useEffect, useState } from "react";
 import type { InvitationData } from "./invitation-types";
 import "./christian-scene.css";
@@ -16,7 +17,7 @@ const LIGHTS = Array.from({ length: 18 }, (_, i) => ({
 export function HinduInvitation({ data, initiallyOpened = false }: { data: InvitationData; initiallyOpened?: boolean }) {
   const [opened, setOpened] = useState(initiallyOpened);
   const [countdown, setCountdown] = useState("");
-  const basePath = `/invite/${data.accessCode}`;
+  const basePath = invitationPaths[data.accessCode];
 
   useEffect(() => {
     const update = () => {

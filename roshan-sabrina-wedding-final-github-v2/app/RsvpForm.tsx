@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { invitationPaths } from "./invitation-links";
 import { FormEvent, useState } from "react";
 import type { InvitationData } from "./invitation-types";
 import { InvitationAtmosphere } from "./InvitationAtmosphere";
@@ -48,7 +49,7 @@ export function RsvpForm({
     key: number;
     type: "accept" | "decline";
   } | null>(null);
-  const basePath = `/invite/${data.accessCode}`;
+  const basePath = invitationPaths[data.accessCode];
 
   async function submitRsvp(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
