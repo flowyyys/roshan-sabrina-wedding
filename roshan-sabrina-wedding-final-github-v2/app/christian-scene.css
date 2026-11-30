@@ -340,3 +340,18 @@ body:has(.scene-envelope) .christian-audio .music-controls {visibility:hidden;po
 @media (max-width:359px) {
  .christian-world .scene-hero .scene-date strong {font-size:26px;}
 }
+/* Keep the longer navigation labels balanced on phones. */
+@media (max-width:899px) {
+ .scene-hero .scene-dock {grid-template-columns:minmax(0,1fr) minmax(80px,.85fr) minmax(0,1fr);gap:4px;left:14px;right:14px;padding:6px;}
+ .scene-hero .scene-dock a:not(.scene-rsvp) {font-size:14px;letter-spacing:0;white-space:nowrap;text-align:center;min-width:0;padding:0 2px;}
+ .scene-hero .scene-dock .scene-rsvp {font-size:22px;letter-spacing:.04em;min-width:0;}
+}
+@media (max-width:359px) {
+ .scene-hero .scene-dock {left:10px;right:10px;gap:2px;}
+ .scene-hero .scene-dock a:not(.scene-rsvp) {font-size:12px;}
+ .scene-hero .scene-dock .scene-rsvp {font-size:20px;}
+}
+/* Animate anchor navigation within either invitation. */
+@media (prefers-reduced-motion:no-preference) {
+ html:has(.christian-world) {scroll-behavior:smooth;}
+}
