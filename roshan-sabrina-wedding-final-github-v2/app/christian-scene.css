@@ -283,3 +283,60 @@ body:has(.scene-envelope) .christian-audio .music-controls {visibility:hidden;po
 
 .scene-subpage.scene-subpage--christian .locations-header::before {display:none;}
 .scene-subpage--christian .location-cross-image {display:block;width:44px;height:58px;object-fit:contain;margin:0 auto 22px;}
+
+/* Keep RSVP visibly stronger than the neighbouring navigation labels. */
+.scene-hero .scene-dock .scene-rsvp {font-size:15px;font-weight:800;letter-spacing:.1em;}
+@media (min-width:900px) {
+ .scene-hero .scene-dock .scene-rsvp {font-size:19px;}
+}
+
+.scene-hero .scene-dock .scene-rsvp {font-family:var(--font-serif),Georgia,serif;font-size:20px;font-weight:600;letter-spacing:.06em;}
+@media (min-width:900px) {
+ .scene-hero .scene-dock .scene-rsvp {font-size:24px;}
+}
+
+/* Coordinated invitation navigation and clearer Christian scene typography. */
+.scene-hero .scene-dock a:not(.scene-rsvp) {font-family:var(--font-serif),Georgia,serif;font-size:16px;font-weight:500;letter-spacing:.01em;}
+.scene-hero .scene-dock .scene-rsvp {font-family:var(--font-serif),Georgia,serif;font-size:23px;font-weight:700;letter-spacing:.06em;}
+.christian-world:not(.hindu-world) .scene-date {padding:14px 16px;background:linear-gradient(145deg,#211a38e8,#17112bdc);border:1px solid #e1c99c45;border-radius:16px;box-shadow:0 6px 24px #100b2433;backdrop-filter:blur(8px);color:#fff6e5;text-shadow:0 2px 5px #100b24;}
+.christian-world:not(.hindu-world) .scene-date p,.christian-world:not(.hindu-world) .scene-city {color:#fff3db;}
+.christian-world:not(.hindu-world) .scene-heading .scene-overline {max-width:250px;margin:0 auto;font-size:9px;font-weight:500;letter-spacing:.12em;line-height:1.6;text-wrap:balance;}
+.christian-world:not(.hindu-world) .scene-heading h1 {margin-top:22px;}
+.christian-world:not(.hindu-world) .scene-vow {max-width:260px;margin:24px auto 0;line-height:1.5;}
+.scene-subpage.scene-subpage--christian .subpage-header::before {content:none;display:none;}
+.scene-subpage--christian .subpage-header {padding-top:6px;}
+@media (min-width:900px) {
+ .scene-hero .scene-dock a:not(.scene-rsvp) {font-size:19px;}
+ .scene-hero .scene-dock .scene-rsvp {font-size:28px;}
+ .christian-world:not(.hindu-world) .scene-date {padding:0 20px;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;}
+ .christian-world:not(.hindu-world) .scene-heading .scene-overline {font-size:11px;letter-spacing:.14em;max-width:310px;}
+ .christian-world:not(.hindu-world) .scene-vow {max-width:350px;}
+}
+@media (max-width:359px) {
+ .scene-hero .scene-dock a:not(.scene-rsvp) {font-size:14px;}
+}
+
+/* Readable date over the artwork, without a separate panel. */
+.christian-world:not(.hindu-world) .scene-date {padding:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;color:#fff7e5;text-shadow:0 1px 2px #120c20,0 2px 5px #120c20,1px 0 1px #120c20,-1px 0 1px #120c20;}
+.christian-world:not(.hindu-world) .scene-date p,.christian-world:not(.hindu-world) .scene-city {color:#fff7e5;font-weight:700;}
+.christian-world:not(.hindu-world) .scene-date strong {font-weight:600;font-variant-numeric:lining-nums;}
+.christian-world:not(.hindu-world) .scene-date strong span {color:#fff7e5;}
+@media (min-width:900px) {
+ .christian-world:not(.hindu-world) .scene-date {padding:0 20px;color:#fff6e5;text-shadow:0 2px 5px #100b24;}
+ .christian-world:not(.hindu-world) .scene-date p,.christian-world:not(.hindu-world) .scene-city {color:#fff3db;}
+ .christian-world:not(.hindu-world) .scene-date strong span {color:var(--scene-gold);}
+}
+
+/* Larger dates and times across both invitations. */
+.christian-world .scene-hero .scene-date strong {font-size:29px;}
+.christian-world .scene-hero .scene-city {font-size:12px;}
+.christian-world .scene-details-date {font-size:24px;}
+.scene-subpage .location-card .location-card__copy strong {font-size:32px;}
+@media (min-width:900px) {
+ .christian-world .scene-hero .scene-date strong {font-size:36px;}
+ .christian-world .scene-hero .scene-city {font-size:15px;}
+ .christian-world .scene-details-date {font-size:29px;}
+}
+@media (max-width:359px) {
+ .christian-world .scene-hero .scene-date strong {font-size:26px;}
+}

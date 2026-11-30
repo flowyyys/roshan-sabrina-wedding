@@ -26,15 +26,15 @@ export const invitations: Record<
     hostNames:
       "Smt. Dongerkerry Sandhya Pai & Sri. Dongerkerry Ramakrishna Pai",
     hostMessage:
-      "warmly invite you and your family to witness and celebrate the marriage of",
+      "warmly invite you and your family on the occasion of the wedding ceremony of",
     roshanParentage: [
-      "G.S/o. (Late) Sri. Dongerkerry Padmanabha Pai & (Late) Smt. Premabai Mangeswaram",
-      "G.S/o. (Late) Sri. Vasudeva Varadendranath Pai & Smt. Susheela Pai",
+      "G.S/o. (Late) Smt. M. Premabai & (Late) Sri. Dongerkerry Padmanabha Pai",
+      "G.S/o. Smt. Susheela Pai & (Late) Sri. Vasudeva Varadendranath Pai",
     ],
     sabrinaParentage: [
       "D/o Smt. Victoria Prescilla Picardo & (Late) Sri. Glen Fredrick Picardo",
-      "G.D/o (Late) Sri. Peter Vincent Picardo & (Late) Smt. Helena Bibiana Picardo",
-      "G.D/o (Late) Sri. Victor Salvador Crasta & (Late) Smt. Philomena Anna Crasta",
+      "G.D/o (Late) Smt. Helena Bibiana Picardo & (Late) Sri. Peter Vincent Picardo",
+      "G.D/o (Late) Smt. Philomena Anna Crasta & (Late) Sri. Victor Salvador Crasta",
     ],
     artUrl: "/peacock-frame.png",
     date: {
