@@ -15,12 +15,14 @@ export function BackgroundMusic({
   const [ambientMuted, setAmbientMuted] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
   const playbackRequested = useRef(false);
+  const mutedRef = useRef(false);
+  const openedAt = useRef(0);
   const videoRef = useRef<HTMLVideoElement>(null);
   const videoPanelRef = useRef<HTMLDivElement>(null);
 
   function startAmbientMusic() {
     const audio = audioRef.current;
-    if (!audio) return;
+    if (!audio || mutedRef.current || videoRef.current && !videoRef.current.paused) return;
     playbackRequested.current = true;
     audio.volume = volume;
     void audio.play().catch(() => {
@@ -29,7 +31,10 @@ export function BackgroundMusic({
   }
 
   function toggleAmbientMute() {
+    // Ignore a click carried over while the opening overlay disappears.
+    if (performance.now() - openedAt.current < 500) return;
     const nextMuted = !ambientMuted;
+    mutedRef.current = nextMuted;
     if (audioRef.current) {
       audioRef.current.muted = nextMuted;
     }
@@ -73,20 +78,26 @@ export function BackgroundMusic({
   useEffect(() => {
     // The custom event runs synchronously within the Open invitation click,
     // retaining the browser's user activation for audible playback on phones.
-    const openInvitation = () => startAmbientMusic();
+    const openInvitation = () => {
+      openedAt.current = performance.now();
+      mutedRef.current = false;
+      setAmbientMuted(false);
+      if (audioRef.current) audioRef.current.muted = false;
+      startAmbientMusic();
+    };
     window.addEventListener("invitation:open", openInvitation);
 
-    const retryAmbientAfterGesture = () => {
-      startAmbientMusic();
-      window.removeEventListener("click", retryAmbientAfterGesture, true);
-      window.removeEventListener("keydown", retryAmbientAfterGesture, true);
+    const retryAmbientAfterGesture = (event: Event) => {
+      if (event.target instanceof Element && event.target.closest(".music-controls")) return;
+      if (startOnInvitationOpen && document.querySelector(".scene-envelope")) return;
+      if (audioRef.current?.paused && !mutedRef.current) startAmbientMusic();
     };
 
     if (!startOnInvitationOpen) {
       startAmbientMusic();
-      window.addEventListener("click", retryAmbientAfterGesture, true);
-      window.addEventListener("keydown", retryAmbientAfterGesture, true);
     }
+    window.addEventListener("click", retryAmbientAfterGesture, true);
+    window.addEventListener("keydown", retryAmbientAfterGesture, true);
     return () => {
       window.removeEventListener("invitation:open", openInvitation);
       window.removeEventListener("click", retryAmbientAfterGesture, true);
@@ -112,6 +123,8 @@ export function BackgroundMusic({
     <>
       <audio
         ref={audioRef}
+        data-invitation-music
+        playsInline
         src={source}
         autoPlay={!startOnInvitationOpen}
         loop

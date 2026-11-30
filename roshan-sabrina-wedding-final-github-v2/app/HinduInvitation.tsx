@@ -2,6 +2,7 @@
 
 import Link from "./InvitationLink";
 import { scrollToInvitation } from "./invitation-scroll";
+import { openInvitationMusic } from "./invitation-music";
 import { invitationPaths } from "./invitation-links";
 import { useEffect, useState } from "react";
 import type { InvitationData } from "./invitation-types";
@@ -37,7 +38,7 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
           <span className="envelope-cross" aria-hidden="true">श्री</span>
           <p className="scene-overline">With love & blessings</p>
           <p className="envelope-title">A sacred beginning.<br /><em>A lifetime of love.</em></p>
-          <button className="envelope-seal" onClick={() => { window.dispatchEvent(new Event("invitation:open")); window.history.replaceState(window.history.state, "", basePath + "?view=invitation"); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
+          <button className="envelope-seal" onClick={() => { openInvitationMusic(); window.history.replaceState(window.history.state, "", basePath + "?view=invitation"); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
             <span>R <i>&</i> S</span>
             <small>Open invitation</small>
             <b aria-hidden="true">↓</b>
