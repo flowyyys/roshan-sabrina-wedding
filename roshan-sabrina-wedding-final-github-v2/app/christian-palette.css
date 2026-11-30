@@ -1,0 +1,119 @@
+/* Bride's palette: sage, maroon, dusty rose, rose gold, soft gold and ivory. */
+.christian-world:not(.hindu-world), .scene-subpage.scene-subpage--christian {
+ --scene-cream:#f4f1e8; --scene-gold:#d7c68c;
+ --paper:#f4f1e8; --ink:#f4f1e8; --taupe:#e3d4cd;
+ --sage-deep:#d7c68c; --maroon:#532a30; --soft-gold:#b29a4c;
+ color:#f4f1e8; background:#424b3b;
+}
+.christian-world:not(.hindu-world) .scene-hero {background:#424b3b;}
+.christian-world:not(.hindu-world) .scene-sky {background:linear-gradient(180deg,#28322555,transparent 45%,#26302322 65%,#263023dd);}
+.christian-world:not(.hindu-world) .scene-light {background:radial-gradient(ellipse at 25% 20%,#bd9b8b20,transparent 40%),radial-gradient(ellipse at 70% 55%,#b29a4c20,transparent 40%);}
+.christian-world:not(.hindu-world) .scene-heading,
+.christian-world:not(.hindu-world) .scene-heading h1,
+.christian-world:not(.hindu-world) .scene-heading h1 span,
+.christian-world:not(.hindu-world) .scene-heading h1 em,
+.christian-world:not(.hindu-world) .scene-heading .scene-overline,
+.christian-world:not(.hindu-world) .scene-heading .scene-vow {text-shadow:none;-webkit-text-stroke-color:#28322599;}
+.christian-world:not(.hindu-world) .scene-date {text-shadow:0 1px 2px #283225,0 2px 4px #283225aa;}
+.christian-world:not(.hindu-world) .scene-dock {background:#374131d9;border-color:#bd9b8b88;box-shadow:0 12px 35px #26302333;}
+.christian-world:not(.hindu-world) .scene-dock .scene-rsvp {background:#f4f1e8;color:#532a30;box-shadow:0 3px 20px #b29a4c22;}
+.christian-world:not(.hindu-world) .scene-dock .scene-rsvp:hover {background:#e9ddd0;}
+.christian-world:not(.hindu-world) .scene-envelope {background:radial-gradient(ellipse at 50% 38%,#737b63,#505b46 48%,#35402f);}
+.christian-world:not(.hindu-world) .scene-envelope::before {border-color:#bd9b8b80;}
+.christian-world:not(.hindu-world) .scene-envelope::after {border-color:#bd9b8b33;}
+.christian-world:not(.hindu-world) .envelope-seal {background:radial-gradient(circle at 35% 25%,#82525a,#532a30 60%,#402027);border-color:#bd9b8b;box-shadow:inset 0 0 0 6px #bd9b8b22,inset 0 0 0 8px #bd9b8b66,0 16px 50px #26302344;}
+.christian-world:not(.hindu-world) .envelope-footnote {color:#e3d4cd;}
+.christian-world:not(.hindu-world) .scene-details {background:linear-gradient(180deg,#424b3b,#626c58 55%,#424b3b);border-color:#bd9b8b55;color:#f4f1e8;}
+.christian-world:not(.hindu-world) .scene-details > .scene-overline,
+.christian-world:not(.hindu-world) .scene-details h2 em,
+.christian-world:not(.hindu-world) .scene-family > span {color:#e2c3b7;}
+.christian-world:not(.hindu-world) .scene-family p {color:#eee4dd;}
+.christian-world:not(.hindu-world) .scene-details-date {border-color:#bd9b8b66;}
+.christian-world:not(.hindu-world) .scene-countdown,
+.christian-world:not(.hindu-world) .scene-back {color:#e3d4cd;}
+.christian-world:not(.hindu-world) .scene-calendar {color:#f4f1e8;border-color:#bd9b8b99;background:#532a3022;}
+.christian-audio:not(.hindu-audio) .music-mute {background:#374131dd;color:#f4f1e8;border-color:#bd9b8b88;}
+.scene-subpage.scene-subpage--christian .subpage-shell__art {opacity:.85;object-position:center 76%;filter:brightness(1.14) saturate(1.08);}
+.scene-subpage.scene-subpage--christian::after {background:linear-gradient(180deg,#424b3bd9,#424b3b80 55%,#263023dd);}
+.scene-subpage.scene-subpage--christian .rsvp-form,
+.scene-subpage.scene-subpage--christian .location-card {background:linear-gradient(145deg,#737b6399,#35402fcc);border-color:#bd9b8b88;box-shadow:0 18px 50px #26302333;}
+.scene-subpage.scene-subpage--christian .subpage-nav a,
+.scene-subpage.scene-subpage--christian .field label,
+.scene-subpage.scene-subpage--christian .attendance legend,
+.scene-subpage.scene-subpage--christian .invite-eyebrow,
+.scene-subpage.scene-subpage--christian .location-card__label,
+.scene-subpage.scene-subpage--christian .location-card__copy strong,
+.scene-subpage.scene-subpage--christian .locations-footer a {color:#e2c3b7;}
+.scene-subpage.scene-subpage--christian .subpage-header h1,
+.scene-subpage.scene-subpage--christian .location-card h2 {color:#f4f1e8;}
+.scene-subpage.scene-subpage--christian .subpage-header > p:not(.invite-eyebrow),
+.scene-subpage.scene-subpage--christian .location-card__copy > p:last-child,
+.scene-subpage.scene-subpage--christian .locations-footer p {color:#eee4dd;}
+.scene-subpage.scene-subpage--christian .field input,
+.scene-subpage.scene-subpage--christian .field textarea {background:#26302388;border-color:#bd9b8b88;color:#f4f1e8;}
+.scene-subpage.scene-subpage--christian .field input::placeholder,
+.scene-subpage.scene-subpage--christian .field textarea::placeholder {color:#e3d4cdaa;}
+.scene-subpage.scene-subpage--christian .field input:focus,
+.scene-subpage.scene-subpage--christian .field textarea:focus {border-color:#d7c68c;box-shadow:0 0 0 3px #b29a4c22;}
+.scene-subpage.scene-subpage--christian .attendance__option span {background:#35402f66;border-color:#bd9b8b88;color:#f4f1e8;}
+.scene-subpage.scene-subpage--christian .attendance__option input:checked + span,
+.scene-subpage.scene-subpage--christian .action-button--primary {background:#f4f1e8;border-color:#bd9b8b;color:#532a30;}
+.scene-subpage.scene-subpage--christian .action-button--primary:hover {background:#e9ddd0;color:#532a30;}
+.scene-subpage.scene-subpage--christian .location-card__number {color:#d7c68c;border-color:#bd9b8b99;background:#b29a4c11;}
+@media (min-width:900px) {
+ .christian-world:not(.hindu-world) .scene-sky {background:linear-gradient(90deg,#424b3b 0%,#424b3bf5 29%,#424b3bc4 43%,#424b3b22 64%,transparent 85%),linear-gradient(0deg,#26302399,transparent 35%);}
+}
+
+/* Brighter artwork across the Christian invitation. */
+.christian-world:not(.hindu-world) .scene-landscape {filter:brightness(1.14) saturate(1.08);}
+.christian-world:not(.hindu-world) .scene-sky {background:linear-gradient(180deg,#28322538,transparent 48%,transparent 65%,#263023c2);}
+@media (min-width:900px) {
+ .christian-world:not(.hindu-world) .scene-sky {background:linear-gradient(90deg,#515d48 0%,#515d48f5 28%,#515d48ac 44%,transparent 75%),linear-gradient(0deg,#26302366,transparent 35%);}
+}
+
+.scene-subpage.scene-subpage--christian .decline-drift p {color:#532a30;}
+
+/* Bright garden accents for the Christian RSVP animations. */
+.scene-subpage--christian :is(.acceptance-bloom, .decline-drift) span {
+ color:#f4f1e8;
+ text-shadow:0 0 10px #f4f1e84d,0 2px 4px #283225;
+}
+.scene-subpage--christian :is(.acceptance-bloom, .decline-drift) span:nth-of-type(3n + 1) {color:#f2c6c3;}
+.scene-subpage--christian :is(.acceptance-bloom, .decline-drift) span:nth-of-type(3n + 2) {color:#f2dc96;}
+.scene-subpage--christian .decline-drift p {
+ background:#f4f1e8;
+ border-color:#bd9b8b;
+ box-shadow:0 0 20px #f4f1e84d,0 8px 24px #28322566;
+}
+
+/* Warm light over the chapel, with contrast behind the names and date. */
+.christian-world:not(.hindu-world) .scene-landscape {filter:brightness(1.24) saturate(1.18);}
+.christian-world:not(.hindu-world) .scene-light {
+ background:radial-gradient(ellipse at 52% 58%,#ffd7a653,transparent 49%),radial-gradient(ellipse at 83% 15%,#ffc2b52e,transparent 38%);
+}
+.christian-world:not(.hindu-world) .scene-sky {
+ background:linear-gradient(180deg,#35433150,transparent 41%,#e9a78f26 61%,#3a3321b0 100%);
+}
+.christian-world:not(.hindu-world) .scene-heading h1 {color:#fff8e9;}
+.christian-world:not(.hindu-world) .scene-heading h1 em {color:#ffe0a3;}
+.christian-world:not(.hindu-world) .scene-petals span {background:linear-gradient(45deg,#d99893,#fff0dc);}
+.christian-world:not(.hindu-world) .scene-details {background:linear-gradient(180deg,#4d5c45,#68765d 56%,#4d5c45);}
+@media (min-width:900px) {
+ .christian-world:not(.hindu-world) .scene-hero {background:#55654d;}
+ .christian-world:not(.hindu-world) .scene-sky {background:linear-gradient(90deg,#55654d 0%,#55654def 28%,#55654da8 44%,transparent 75%),linear-gradient(0deg,#3a332166,transparent 35%);}
+}
+
+/* Warm the sky without tinting the chapel or garden foliage. */
+.christian-world:not(.hindu-world),
+.christian-world:not(.hindu-world) .scene-hero {background:#755154;}
+.christian-world:not(.hindu-world) .scene-sky {
+ background:linear-gradient(180deg,#775257f5 0%,#96696de8 28%,#bb8885bd 45%,#e9a78f35 63%,transparent 73%,#42272bb5 100%);
+}
+.christian-world:not(.hindu-world) .scene-details {
+ background:linear-gradient(180deg,#644248,#80575b 56%,#644248);
+}
+@media (min-width:900px) {
+ .christian-world:not(.hindu-world) .scene-sky {
+  background:linear-gradient(90deg,#755154 0%,#755154f2 32%,#75515485 52%,transparent 78%),linear-gradient(180deg,#96696dbb,transparent 66%,#42272b66);
+ }
+}
