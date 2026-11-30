@@ -355,3 +355,4 @@ body:has(.scene-envelope) .christian-audio .music-controls {visibility:hidden;po
 @media (prefers-reduced-motion:no-preference) {
  html:has(.christian-world) {scroll-behavior:smooth;}
 }
+.scene-hero .scene-dock .scene-rsvp {font-family:var(--font-display),Georgia,serif;font-weight:700;-webkit-text-stroke:.35px currentColor;letter-spacing:.025em;}
