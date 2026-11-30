@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "./InvitationLink";
+import { scrollToInvitation } from "./invitation-scroll";
 import { invitationPaths } from "./invitation-links";
 import { useEffect, useState } from "react";
 import type { InvitationData } from "./invitation-types";
@@ -67,7 +68,7 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
           <span className="scene-city">{data.locations[0]?.time} · {data.locationSummary}</span>
         </div>
         <nav className="scene-dock" aria-label="Invitation navigation">
-          <a href="#celebration">View Invitation</a>
+          <a href="#celebration" onClick={scrollToInvitation}>View Invitation</a>
           <Link href={`${basePath}/rsvp`} className="scene-rsvp">RSVP</Link>
           <Link href={`${basePath}/locations`}>View Location</Link>
         </nav>
