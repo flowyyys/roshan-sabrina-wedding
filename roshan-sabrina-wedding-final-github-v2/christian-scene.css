@@ -351,3 +351,7 @@ body:has(.scene-envelope) .christian-audio .music-controls {visibility:hidden;po
  .scene-hero .scene-dock a:not(.scene-rsvp) {font-size:12px;}
  .scene-hero .scene-dock .scene-rsvp {font-size:20px;}
 }
+/* Animate anchor navigation within either invitation. */
+@media (prefers-reduced-motion:no-preference) {
+ html:has(.christian-world) {scroll-behavior:smooth;}
+}
