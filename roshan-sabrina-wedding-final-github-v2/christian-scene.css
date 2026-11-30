@@ -355,4 +355,13 @@ body:has(.scene-envelope) .christian-audio .music-controls {visibility:hidden;po
 @media (prefers-reduced-motion:no-preference) {
  html:has(.christian-world) {scroll-behavior:smooth;}
 }
-.scene-hero .scene-dock .scene-rsvp {font-family:var(--font-display),Georgia,serif;font-weight:700;-webkit-text-stroke:.35px currentColor;letter-spacing:.025em;}
+.scene-hero .scene-dock .scene-rsvp {font-family:Georgia,"Times New Roman",serif;font-weight:700;-webkit-text-stroke:0;letter-spacing:.025em;}
+
+/* Match the date's contrast treatment without adding a text panel. */
+.christian-world:not(.hindu-world) .scene-heading h1,
+.christian-world:not(.hindu-world) .scene-heading h1 span,
+.christian-world:not(.hindu-world) .scene-heading h1 em,
+.christian-world:not(.hindu-world) .scene-heading .scene-overline,
+.christian-world:not(.hindu-world) .scene-heading .scene-vow {
+ text-shadow:0 1px 2px #120c20,0 2px 5px #120c20,1px 0 1px #120c20,-1px 0 1px #120c20;
+}
