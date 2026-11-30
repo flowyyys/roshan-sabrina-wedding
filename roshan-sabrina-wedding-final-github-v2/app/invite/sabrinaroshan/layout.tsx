@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { BackgroundMusic } from "@/app/BackgroundMusic";
 import "@/app/christian-scene.css";
+import "@/app/christian-palette.css";
 
 export default function ChristianInvitationLayout({ children }: { children: ReactNode }) {
   return (

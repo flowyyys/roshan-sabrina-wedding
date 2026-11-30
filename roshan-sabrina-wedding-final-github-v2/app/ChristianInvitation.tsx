@@ -47,7 +47,7 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
       )}
 
       <section className="scene-hero" aria-label="Our wedding invitation" inert={!opened}>
-        <img className="scene-landscape" src="/christian-chapel-garden.png" alt="A softly illuminated Christian chapel in a white rose garden at twilight" fetchPriority="high" />
+        <img className="scene-landscape" src="/christian-chapel-sage-rose.png" alt="A softly illuminated Christian chapel in a white rose garden at twilight" fetchPriority="high" />
         <div className="scene-sky" aria-hidden="true" />
         <div className="scene-light" aria-hidden="true" />
         <div className="scene-fireflies" aria-hidden="true">

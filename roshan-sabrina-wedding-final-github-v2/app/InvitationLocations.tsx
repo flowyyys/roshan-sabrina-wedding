@@ -9,7 +9,7 @@ export function InvitationLocations({ data }: { data: InvitationData }) {
 
   return (
     <main className={`subpage-shell subpage-shell--${data.theme} scene-subpage scene-subpage--${data.theme}`}>
-      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-garden.png" : "/hindu-temple-garden-sharp.png"} alt="" />
+      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-sage-rose.png" : "/hindu-temple-garden-sharp.png"} alt="" />
       <InvitationAtmosphere />
       <div className="subpage-panel locations-panel">
         <nav className="subpage-nav" aria-label="Invitation navigation">
