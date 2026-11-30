@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
+import { invitationMetadata } from "@/app/invitation-metadata";
 import { HinduInvitation } from "@/app/HinduInvitation";
 import { invitations } from "@/app/invitation-data";
 
-export const metadata: Metadata = {
-  title: "Our Wedding Invitation",
-  robots: { index: false, follow: false },
-};
+export const metadata: Metadata = invitationMetadata("roshansabrina");
 
 export default async function RoshanSabrinaInvitationPage({ searchParams }: {
   searchParams: Promise<{ view?: string }>;

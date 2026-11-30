@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { invitationPaths } from "./invitation-links";
 import type { InvitationData } from "./invitation-types";
 import { InvitationAtmosphere } from "./InvitationAtmosphere";
 import "./christian-scene.css";
 
 export function InvitationLocations({ data }: { data: InvitationData }) {
-  const basePath = `/invite/${data.accessCode}`;
+  const basePath = invitationPaths[data.accessCode];
 
   return (
     <main className={`subpage-shell subpage-shell--${data.theme} scene-subpage scene-subpage--${data.theme}`}>
