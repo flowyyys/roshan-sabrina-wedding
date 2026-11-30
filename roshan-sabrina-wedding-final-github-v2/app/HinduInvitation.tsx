@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./InvitationLink";
 import { invitationPaths } from "./invitation-links";
 import { useEffect, useState } from "react";
 import type { InvitationData } from "./invitation-types";
@@ -36,7 +36,7 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
           <span className="envelope-cross" aria-hidden="true">श्री</span>
           <p className="scene-overline">With love & blessings</p>
           <p className="envelope-title">A sacred beginning.<br /><em>A lifetime of love.</em></p>
-          <button className="envelope-seal" onClick={() => { window.dispatchEvent(new Event("invitation:open")); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
+          <button className="envelope-seal" onClick={() => { window.dispatchEvent(new Event("invitation:open")); window.history.replaceState(window.history.state, "", basePath + "?view=invitation"); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
             <span>R <i>&</i> S</span>
             <small>Open invitation</small>
             <b aria-hidden="true">↓</b>
@@ -46,7 +46,7 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
       )}
 
       <section className="scene-hero" aria-label="Our wedding invitation" inert={!opened}>
-        <img className="scene-landscape" src="/hindu-temple-garden.png" alt="The white domed temple from your reference, illustrated at dusk with marigolds and glowing lamps" fetchPriority="high" />
+        <img className="scene-landscape" src="/hindu-temple-garden-sharp.png" alt="Temple courtyard at sunset with a white tower, golden lamps and flowering gardens" fetchPriority="high" />
         <div className="scene-sky" aria-hidden="true" />
         <div className="scene-light" aria-hidden="true" />
         <div className="scene-fireflies" aria-hidden="true">
@@ -61,17 +61,15 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
           
           <p className="scene-overline">|| SHREE KULADEVATHA PRASANA ||</p>
           <h1><span>Roshan</span><em>with</em><span>Sabrina</span></h1>
-          <p className="scene-vow">A sacred beginning.<br />A lifetime together.</p>
         </header>
         <div className="scene-date" aria-label={data.date.ariaLabel}>
-          <p>We’re getting married</p>
           <strong>{data.date.day} <span>/</span> {data.date.month} <span>/</span> {data.date.year}</strong>
           <span className="scene-city">{data.locations[0]?.time} · {data.locationSummary}</span>
         </div>
         <nav className="scene-dock" aria-label="Invitation navigation">
-          <a href="#celebration">The wedding</a>
+          <a href="#celebration">View Invitation</a>
           <Link href={`${basePath}/rsvp`} className="scene-rsvp">RSVP</Link>
-          <Link href={`${basePath}/locations`}>{data.locationLabel}</Link>
+          <Link href={`${basePath}/locations`}>View Location</Link>
         </nav>
       </section>
 
@@ -89,8 +87,9 @@ export function HinduInvitation({ data, initiallyOpened = false }: { data: Invit
           <span aria-hidden="true">&</span>
           <div><h3>Sabrina</h3>{data.sabrinaParentage.map(line => <p key={line}>{line}</p>)}</div>
         </div>
+        <p className="scene-muhurtham">Muhurtham</p>
         <p className="scene-details-date">{data.date.weekday}, {data.date.day} {data.date.month} {data.date.year}</p>
-        <p className="scene-venue">{data.locations[0]?.name}<br />{data.locations[0]?.address}<br />{data.locations[0]?.time}</p>
+        <p className="scene-venue">{data.locations[0]?.name}<br />{data.locations[0]?.address}<br /><span className="scene-ceremony-time">{data.locations[0]?.time}</span></p>
         <p className="scene-countdown" aria-label="Time until the wedding">{countdown || "A day to remember"}</p>
         <a className="scene-calendar" href={data.calendarUrl} target="_blank" rel="noreferrer">Save the date <span aria-hidden="true">↗</span></a>
         <p className="scene-closing">We can’t wait to celebrate with you.</p>

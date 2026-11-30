@@ -13,8 +13,8 @@ const previews = {
   roshansabrina: {
     title: "Roshan with Sabrina — Our Wedding",
     description: "Join us on 10 February 2027 at Mahalasa Hall, Mardol, Goa. Open your wedding invitation and RSVP.",
-    image: "/social/rs-wedding-v1.jpg",
-    alt: "Roshan with Sabrina, 10 February 2027, Goa — a marigold temple garden",
+    image: "/social/rs-wedding-v2.jpg",
+    alt: "Roshan with Sabrina, 10 February 2027, Goa — a sunset temple courtyard with a white tower",
   },
 };
 

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./InvitationLink";
 import { invitationPaths } from "./invitation-links";
 import { FormEvent, useState } from "react";
 import type { InvitationData } from "./invitation-types";
@@ -91,7 +91,7 @@ export function RsvpForm({
 
   return (
     <main className={`subpage-shell subpage-shell--${data.theme} scene-subpage scene-subpage--${data.theme}`}>
-      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-garden.png" : "/hindu-temple-garden.png"} alt="" />
+      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-garden.png" : "/hindu-temple-garden-sharp.png"} alt="" />
       <InvitationAtmosphere />
       {responseAnimation?.type === "accept" ? (
         <div

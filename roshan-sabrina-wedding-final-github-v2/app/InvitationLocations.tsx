@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "./InvitationLink";
 import { invitationPaths } from "./invitation-links";
 import type { InvitationData } from "./invitation-types";
 import { InvitationAtmosphere } from "./InvitationAtmosphere";
@@ -9,7 +9,7 @@ export function InvitationLocations({ data }: { data: InvitationData }) {
 
   return (
     <main className={`subpage-shell subpage-shell--${data.theme} scene-subpage scene-subpage--${data.theme}`}>
-      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-garden.png" : "/hindu-temple-garden.png"} alt="" />
+      <img className="subpage-shell__art" src={data.theme === "christian" ? "/christian-chapel-garden.png" : "/hindu-temple-garden-sharp.png"} alt="" />
       <InvitationAtmosphere />
       <div className="subpage-panel locations-panel">
         <nav className="subpage-nav" aria-label="Invitation navigation">
@@ -18,7 +18,6 @@ export function InvitationLocations({ data }: { data: InvitationData }) {
         </nav>
 
         <header className="subpage-header locations-header">
-          {data.theme === "christian" && <img className="location-cross-image" src="/floral-cross.png" alt="Floral Christian cross" />}
           <p className="invite-eyebrow">
             Roshan {data.theme === "christian" ? "weds" : "with"} Sabrina
           </p>

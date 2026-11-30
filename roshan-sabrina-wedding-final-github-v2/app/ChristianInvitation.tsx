@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./InvitationLink";
 import { invitationPaths } from "./invitation-links";
 import { useEffect, useState } from "react";
 import type { LandingInvitationData } from "./invitation-types";
@@ -35,7 +35,7 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
           <span className="envelope-cross" aria-hidden="true">✝</span>
           <p className="scene-overline">A little invitation</p>
           <p className="envelope-title">to a lifetime<br /><em>of love.</em></p>
-          <button className="envelope-seal" onClick={() => { window.dispatchEvent(new Event("invitation:open")); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
+          <button className="envelope-seal" onClick={() => { window.dispatchEvent(new Event("invitation:open")); window.history.replaceState(window.history.state, "", basePath + "?view=invitation"); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
             <span>R <i>&</i> S</span>
             <small>Open invitation</small>
             <b aria-hidden="true">↓</b>
@@ -58,7 +58,7 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
         <header className="scene-heading">
           <img className="scene-cross scene-cross--image" src="/floral-cross.png" alt="Floral Christian cross" />
           <p className="scene-overline">Together with our families</p>
-          <h1><span>Roshan</span><em>&</em><span>Sabrina</span></h1>
+          <h1><span>Sabrina</span><em>&</em><span>Roshan</span></h1>
           <p className="scene-vow">Faith brought us here.<br />Love leads us forward.</p>
         </header>
         <div className="scene-date" aria-label={data.date.ariaLabel}>
@@ -67,9 +67,9 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
           <span className="scene-city">{data.locationSummary}</span>
         </div>
         <nav className="scene-dock" aria-label="Invitation navigation">
-          <a href="#celebration">The wedding</a>
+          <a href="#celebration">View Invitation</a>
           <Link href={`${basePath}/rsvp`} className="scene-rsvp">RSVP</Link>
-          <Link href={`${basePath}/locations`}>Locations</Link>
+          <Link href={`${basePath}/locations`}>View Location</Link>
         </nav>
       </section>
 

@@ -45,7 +45,7 @@ test("keeps the two invitation experiences unlinked and distinct", async () => {
   assert.match(data, /locationLabel: "Location"/);
   assert.match(data, /locationLabel: "Locations"/);
   assert.match(data, /Dongerkerry Ramakrishna Pai/);
-  assert.match(data, /G\.S\/o\. \(Late\) Sri\. Dongerkerry Padmanabha Pai/);
+  assert.match(data, /G\.S\/o\. \(Late\) Smt\. M\. Premabai & \(Late\) Sri\. Dongerkerry Padmanabha Pai/);
   assert.match(data, /Daughter of \(Late\) Mr\. Glen Fredrick Picardo/);
   assert.doesNotMatch(data, /With the blessings of our families/);
   assert.doesNotMatch(rsvp, /phone|meal/i);
