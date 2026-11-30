@@ -8,7 +8,7 @@ export default function HinduInvitationLayout({ children }: { children: ReactNod
     <>
       {children}
       <div className="christian-audio hindu-audio">
-        <BackgroundMusic startOnInvitationOpen showSong={false} volume={1} source="/media/background-music-mellow-v2.mp3" />
+        <BackgroundMusic startOnInvitationOpen showSong={false} volume={1} source="/media/background-music-phone-v3.mp3" />
       </div>
     </>
   );
