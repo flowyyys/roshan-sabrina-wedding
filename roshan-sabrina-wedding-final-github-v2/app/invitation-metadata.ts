@@ -5,10 +5,10 @@ import { invitationPaths } from "./invitation-links";
 const origin = "https://roshanandsabrina.life";
 const previews = {
   sabrinaroshan: {
-    title: "Roshan & Sabrina — Our Wedding",
+    title: "Sabrina & Roshan — Our Wedding",
     description: "Join us on 30 December 2026 in Bangalore. Open your wedding invitation and RSVP.",
-    image: "/social/sr-wedding-v1.jpg",
-    alt: "Roshan and Sabrina, 30 December 2026, Bangalore — a twilight church garden",
+    image: "/social/sr-wedding-v2.jpg",
+    alt: "Sabrina and Roshan, 30 December 2026, Bangalore — a sage and rose chapel garden",
   },
   roshansabrina: {
     title: "Roshan with Sabrina — Our Wedding",
