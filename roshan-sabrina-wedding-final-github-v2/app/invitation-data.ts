@@ -72,7 +72,7 @@ export const invitations: Record<
     invitationLine: "Faith brought us here; love leads us forward",
     lineageStyle: "classic",
     roshanParentage: [
-      "Son of D. Ramakrishna Pai & D. Sandhya Pai",
+      "Son of Mr. D. Ramakrishna Pai & Mrs. D. Sandhya Pai",
     ],
     sabrinaParentage: [
       "Daughter of (Late) Mr. Glen Fredrick Picardo & Mrs. Victoria Prescilla Picardo",
