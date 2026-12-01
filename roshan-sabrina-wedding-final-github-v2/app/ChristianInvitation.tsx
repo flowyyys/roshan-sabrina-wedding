@@ -34,7 +34,7 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
     <main className={`christian-world ${opened ? "is-open" : ""}`}>
       {!opened && (
         <div className="scene-envelope">
-          <span className="envelope-cross" aria-hidden="true">✝</span>
+          <img className="envelope-cross scene-cross--image" src="/floral-cross.png" alt="" />
           <p className="scene-overline">A little invitation</p>
           <p className="envelope-title">to a lifetime<br /><em>of love.</em></p>
           <button className="envelope-seal" onClick={() => { openInvitationMusic(); window.history.replaceState(window.history.state, "", basePath + "?view=invitation"); setOpened(true); }} aria-label="Open Roshan and Sabrina’s invitation">
@@ -79,9 +79,9 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
         <p className="scene-overline">Two families. One beautiful promise.</p>
         <h2 id="celebration-heading">A day of love,<br /><em>a lifetime of grace.</em></h2>
         <div className="scene-family">
-          <div><h3>Roshan</h3>{data.roshanParentage.map(line => <p key={line}>{line}</p>)}</div>
-          <span aria-hidden="true">&</span>
           <div><h3>Sabrina</h3>{data.sabrinaParentage.map(line => <p key={line}>{line}</p>)}</div>
+          <span aria-hidden="true">&</span>
+          <div><h3>Roshan</h3>{data.roshanParentage.map(line => <p key={line}>{line}</p>)}</div>
         </div>
         <p className="scene-details-date">{data.date.weekday}, {data.date.day} {data.date.month} {data.date.year}</p>
         <p className="scene-countdown" aria-label="Time until the wedding">{countdown || "A day to remember"}</p>
