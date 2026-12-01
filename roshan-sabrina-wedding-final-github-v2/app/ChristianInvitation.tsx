@@ -62,7 +62,6 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
           <p className="scene-overline">Together with our families</p>
           <h1><span>Sabrina</span><em>&</em><span>Roshan</span></h1>
           <div className="scene-date" aria-label={data.date.ariaLabel}>
-            <p>We’re getting married</p>
             <strong>{data.date.day} <span>/</span> {data.date.month} <span>/</span> {data.date.year}</strong>
             <span className="scene-city">{data.locationSummary}</span>
           </div>
