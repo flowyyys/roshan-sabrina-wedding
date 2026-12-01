@@ -14,7 +14,7 @@
 .christian-world:not(.hindu-world) .scene-heading h1 em,
 .christian-world:not(.hindu-world) .scene-heading .scene-overline,
 .christian-world:not(.hindu-world) .scene-heading .scene-vow {text-shadow:none;-webkit-text-stroke-color:#28322599;}
-.christian-world:not(.hindu-world) .scene-date {text-shadow:0 1px 2px #283225,0 2px 4px #283225aa;}
+.christian-world:not(.hindu-world) .scene-date {text-shadow:none;}
 .christian-world:not(.hindu-world) .scene-dock {background:#374131d9;border-color:#bd9b8b88;box-shadow:0 12px 35px #26302333;}
 .christian-world:not(.hindu-world) .scene-dock .scene-rsvp {background:#f4f1e8;color:#532a30;box-shadow:0 3px 20px #b29a4c22;}
 .christian-world:not(.hindu-world) .scene-dock .scene-rsvp:hover {background:#e9ddd0;}
@@ -117,3 +117,9 @@
   background:linear-gradient(90deg,#755154 0%,#755154f2 32%,#75515485 52%,transparent 78%),linear-gradient(180deg,#96696dbb,transparent 66%,#42272b66);
  }
 }
+
+.christian-world:not(.hindu-world) .scene-hero .scene-date {text-shadow:none;}
+
+
+.christian-world:not(.hindu-world) .scene-envelope .envelope-cross {width:42px;height:54px;object-fit:contain;margin:0 0 20px;}
+
