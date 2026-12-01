@@ -59,7 +59,7 @@ export function ChristianInvitation({ data, initiallyOpened = false }: { data: L
         <div className="scene-monogram" aria-hidden="true">R<span>&</span>S</div>
         <header className="scene-heading">
           <img className="scene-cross scene-cross--image" src="/floral-cross.png" alt="Floral Christian cross" />
-          <p className="scene-overline">Together with our families</p>
+          <p className="scene-overline">Together with our families<br />we invite you to the wedding of</p>
           <h1><span>Sabrina</span><em>&</em><span>Roshan</span></h1>
           <div className="scene-date" aria-label={data.date.ariaLabel}>
             <strong>{data.date.day} <span>/</span> {data.date.month} <span>/</span> {data.date.year}</strong>
