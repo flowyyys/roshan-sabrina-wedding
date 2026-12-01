@@ -123,3 +123,26 @@
 
 .christian-world:not(.hindu-world) .scene-envelope .envelope-cross {width:42px;height:54px;object-fit:contain;margin:0 0 20px;}
 
+
+
+/* Lift the date group away from the brighter chapel details on phones. */
+@media (max-width:899px) {
+ .christian-world:not(.hindu-world) .scene-hero .scene-date {bottom:145px;}
+}
+@media (max-width:899px) and (max-height:740px) {
+ .christian-world:not(.hindu-world) .scene-hero .scene-date {bottom:130px;}
+}
+
+
+
+
+
+.christian-world:not(.hindu-world) .scene-hero .scene-heading .scene-date {
+ position:static;
+ inset:auto;
+ margin:24px auto 0;
+ padding:0;
+}
+@media (max-height:740px) {
+ .christian-world:not(.hindu-world) .scene-hero .scene-heading .scene-date {margin-top:16px;}
+}
